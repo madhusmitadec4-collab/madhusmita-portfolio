@@ -3,96 +3,327 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Madhusmita Mohanty | Data Analyst Portfolio</title>
+
+    <title>Madhusmita Mohanty | HR Analyst & Data Analyst</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #1f2937;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 46px;
+            margin-bottom: 15px;
+        }
+
+        header h2 {
+            font-size: 21px;
+            font-weight: normal;
+            color: #d1d5db;
+            margin-bottom: 25px;
+        }
+
+        header p {
+            max-width: 750px;
+            margin: auto;
+            color: #e5e7eb;
+            font-size: 17px;
+        }
+
+        nav {
+            background: white;
+            padding: 16px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            z-index: 10;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #374151;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 25px;
+        }
+
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 25px;
+            color: #111827;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            color: #111827;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: #e8eefc;
+            color: #1e40af;
+            padding: 9px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .resume-button {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .resume-button:hover {
+            background: #1d4ed8;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        footer {
+            background: #111827;
+            color: #d1d5db;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 34px;
+            }
+
+            header h2 {
+                font-size: 17px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
+<header>
     <h1>Madhusmita Mohanty</h1>
 
-    <h2>HR Analyst | Data Analyst | Power BI | SQL | Excel | DAX</h2>
+    <h2>HR Analyst | People Analytics | Data Analyst</h2>
 
     <p>
-        Welcome to my portfolio. I am an HR professional transitioning into
-        Data Analytics, with experience in HR MIS, reporting, recruitment
-        analytics and business reporting.
+        HR analytics professional with experience in HR MIS, reporting,
+        workforce data and business analytics, with hands-on skills in
+        SQL, Power BI, Excel, DAX, Power Query and Python.
     </p>
+</header>
 
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
     <h2>About Me</h2>
 
-    <p>
-        I have experience in HR operations, MIS reporting, recruitment and
-        employee data analysis. I am building my expertise in SQL, Excel,
-        Power BI, DAX, Power Query, Statistics and Python to solve
-        business problems using data.
-    </p>
+    <div class="card">
+        <p>
+            I am an HR Analyst / People Analytics professional with
+            experience in HR MIS, reporting, employee data, recruitment
+            analytics and KPI reporting.
+        </p>
 
+        <br>
+
+        <p>
+            I use data to understand workforce trends, build dashboards,
+            monitor KPIs and support business decision-making. My analytics
+            toolkit includes SQL, Power BI, DAX, Power Query, Advanced Excel
+            and Python.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
     <h2>Skills</h2>
 
-    <ul>
-        <li>SQL</li>
-        <li>Microsoft Excel & Advanced Excel</li>
-        <li>Power BI</li>
-        <li>DAX</li>
-        <li>Power Query</li>
-        <li>Statistics</li>
-        <li>Python</li>
-        <li>HR & Workforce Analytics</li>
-        <li>HR MIS & KPI Reporting</li>
-        <li>Dashboard Development</li>
-    </ul>
+    <div class="skills">
+        <span class="skill">SQL</span>
+        <span class="skill">Power BI</span>
+        <span class="skill">DAX</span>
+        <span class="skill">Power Query</span>
+        <span class="skill">Advanced Excel</span>
+        <span class="skill">Python</span>
+        <span class="skill">Pandas</span>
+        <span class="skill">Statistics</span>
+        <span class="skill">HR Analytics</span>
+        <span class="skill">People Analytics</span>
+        <span class="skill">HR MIS</span>
+        <span class="skill">KPI Reporting</span>
+        <span class="skill">Dashboard Development</span>
+        <span class="skill">Data Analysis</span>
+    </div>
+</section>
 
+<section id="projects">
     <h2>Featured Projects</h2>
 
-    <h3>Zetheta Auto-Loan Securitisation Analytics</h3>
+    <div class="card-container">
 
-    <p>
-        Power BI analytics project covering delinquency analysis,
-        IFRS 9 ECL, waterfall calculations, stress testing,
-        investor reporting and risk triggers.
-    </p>
+        <div class="card">
+            <h3>HR Workforce Analytics</h3>
 
-    <h3>HR Workforce Analytics</h3>
+            <p>
+                Workforce analytics project focused on employee data,
+                attrition, workforce KPIs and HR insights using
+                Power BI, SQL, Excel and Python.
+            </p>
+        </div>
 
-    <p>
-        Workforce analytics project focused on employee data,
-        workforce KPIs, attrition and HR insights using Power BI,
-        SQL and Python.
-    </p>
+        <div class="card">
+            <h3>E-commerce Analytics</h3>
 
-    <h3>E-commerce Analytics</h3>
+            <p>
+                Data analytics project focused on sales, customers,
+                products and business performance using SQL and
+                Power BI.
+            </p>
+        </div>
 
-    <p>
-        Data analysis project focused on sales, customers,
-        products and business performance.
-    </p>
+        <div class="card">
+            <h3>Recruitment Analytics</h3>
 
+            <p>
+                Analytics project focused on recruitment pipeline,
+                candidate sourcing, hiring trends and recruitment
+                performance reporting.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience">
     <h2>Experience</h2>
 
-    <p>
-        HR Analyst<br>
-        Enpowertek India Pvt. Ltd.
-    </p>
+    <div class="card">
+        <h3>HR Analyst — Enpowertek India Pvt. Ltd.</h3>
 
-    <p>
-        Experience in HR MIS, employee reporting, attendance,
-        timesheets, payroll-related reporting, recruitment analytics
-        and business reporting.
-    </p>
+        <p>
+            HR MIS and analytics-focused responsibilities including
+            employee reporting, attendance and timesheet tracking,
+            KPI reporting, workforce data analysis and management
+            reporting.
+        </p>
+    </div>
 
+    <br>
+
+    <div class="card">
+        <h3>MIS & HR Experience</h3>
+
+        <p>
+            Experience across HR operations, MIS reporting, employee
+            data, recruitment analytics, reporting and business
+            coordination.
+        </p>
+    </div>
+</section>
+
+<section id="resume">
     <h2>Resume</h2>
 
-    <p>
-        <a href="Madhusmita_Mohanty_Data_Analyst_Resume.pdf" download>
+    <div class="card">
+        <p>
+            Download my resume to learn more about my HR analytics,
+            MIS and data analytics experience.
+        </p>
+
+        <a class="resume-button"
+           href="Madhusmita_Mohanty_HR_Analyst_Resume.pdf"
+           download>
             Download Resume
         </a>
-    </p>
+    </div>
+</section>
 
+<section id="contact" class="contact">
     <h2>Contact</h2>
 
-    <p>
-        LinkedIn | GitHub | Email
-    </p>
+    <div class="card">
+        <p>
+            📧 madhusmitadec4@gmail.com
+        </p>
+
+        <p>
+            📍 Chennai, Tamil Nadu
+        </p>
+
+        <p>
+            LinkedIn | GitHub
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Madhusmita Mohanty | HR Analyst & Data Analyst
+</footer>
 
 </body>
 </html>
